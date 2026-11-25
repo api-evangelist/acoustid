@@ -84,25 +84,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Acoustid Domain Security](https://apis.io/security/acoustid/acoustid-domain-security/)
+- [AcoustID Domain Security](https://apis.io/security/acoustid/acoustid-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Acoustid Plans Pricing](https://apis.io/plans/acoustid/acoustid-plans-pricing/)
+- [AcoustID Plans Pricing](https://apis.io/plans/acoustid/acoustid-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Acoustid Rate Limits](https://apis.io/rate-limits/acoustid/acoustid-rate-limits/)
+- [AcoustID Rate Limits](https://apis.io/rate-limits/acoustid/acoustid-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Acoustid Finops](https://apis.io/finops/acoustid/acoustid-finops/)
+- [AcoustID Finops](https://apis.io/finops/acoustid/acoustid-finops/)
 
 ## Where to find this API
 
@@ -115,16 +115,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.9** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
 **Agent readiness 0.6** — human-only
 
@@ -149,8 +149,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/acoustid/](https://apis.io/providers/acoustid/).
 
