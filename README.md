@@ -80,6 +80,18 @@ Everything profiled for AcoustID is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Acoustid Context](https://apis.io/jsonld/acoustid/acoustid-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AcoustID API Rules](https://apis.io/rules/acoustid/acoustid-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -112,19 +124,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://acoustid.org/webservice)
 - [Pricing](https://acoustid.biz/)
 - [Blog](https://blog.acoustid.org/)
+- [Privacy policy](https://acoustid.org/privacy)
+- [Status](https://status.acoustid.org/)
 
 ## API Evangelist rating
 
-**Kin Score 10.9** — minimal · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 12.7** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 9.5 |
+| Operational transparency | 10.5 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 14.9 |
+| Access clarity | 18.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -151,12 +165,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/acoustid/](https://apis.io/providers/acoustid/).
 
